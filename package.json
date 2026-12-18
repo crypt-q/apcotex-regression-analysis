@@ -1,0 +1,13 @@
+{
+  "name": "apcotex-regression-analysis",
+  "version": "1.0.0",
+  "description": "Builds the Word project report for the Apcotex Industries trend regression analysis",
+  "private": true,
+  "scripts": {
+    "report": "node scripts/build_report.js"
+  },
+  "dependencies": {
+    "docx": "^9.0.0"
+  },
+  "license": "MIT"
+}
